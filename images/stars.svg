@@ -1,0 +1,32 @@
+<svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+<rect width="48" height="48" fill="#F58220"/>
+</mask>
+<g mask="url(#mask0_121_513)">
+<path d="M11.65 42L14.9 27.95L4 18.5L18.4 17.25L24 4L29.6 17.25L44 18.5L33.1 27.95L36.35 42L24 34.55L11.65 42Z" fill="#F58220"/>
+</g>
+<mask id="mask1_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="48" y="0" width="48" height="48">
+<rect x="48" width="48" height="48" fill="#F58220"/>
+</mask>
+<g mask="url(#mask1_121_513)">
+<path d="M59.65 42L62.9 27.95L52 18.5L66.4 17.25L72 4L77.6 17.25L92 18.5L81.1 27.95L84.35 42L72 34.55L59.65 42Z" fill="#F58220"/>
+</g>
+<mask id="mask2_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="96" y="0" width="48" height="48">
+<rect x="96" width="48" height="48" fill="#F58220"/>
+</mask>
+<g mask="url(#mask2_121_513)">
+<path d="M107.65 42L110.9 27.95L100 18.5L114.4 17.25L120 4L125.6 17.25L140 18.5L129.1 27.95L132.35 42L120 34.55L107.65 42Z" fill="#F58220"/>
+</g>
+<mask id="mask3_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="144" y="0" width="48" height="48">
+<rect x="144" width="48" height="48" fill="#F58220"/>
+</mask>
+<g mask="url(#mask3_121_513)">
+<path d="M155.65 42L158.9 27.95L148 18.5L162.4 17.25L168 4L173.6 17.25L188 18.5L177.1 27.95L180.35 42L168 34.55L155.65 42Z" fill="#F58220"/>
+</g>
+<mask id="mask4_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="192" y="0" width="48" height="48">
+<rect x="192" width="48" height="48" fill="#F58220"/>
+</mask>
+<g mask="url(#mask4_121_513)">
+<path d="M203.65 42L206.9 27.95L196 18.5L210.4 17.25L216 4L221.6 17.25L236 18.5L225.1 27.95L228.35 42L216 34.55L203.65 42Z" fill="#F58220"/>
+</g>
+</svg>

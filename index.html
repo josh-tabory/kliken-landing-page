@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Paytone+One&display=swap">
+    
+
+</head>
+<body>
+
+<!-- Button trigger modal -->
+  
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <!-- <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div> -->
+        <div class="modal-body">
+            <div class="form__field">
+                <label for="name">Name:<span id="errName" class="error">Name is required</span></label>
+                <input name="name" type="text" id="name" placeholder="Your Name">
+            <div data-lastpass-icon-root="" style="position: relative !important; height: 0px !important; width: 0px !important; float: left !important;"></div></div>
+            
+            <div class="form__field">
+                <label for="email">Email:<span id="errEmail" class="error">Please enter in a valid email</span></label>
+                <input name="email" type="email" id="email" placeholder="youremail@yourwebsite.com">
+            </div>
+            
+            <div class="form__field">
+                <label for="website">My Website:<span id="errWebsite" class="error">Please enter a valid URL</span></label>
+                <input name="website" type="text" id="website" placeholder="www.mywebsite.com">
+            </div>
+            
+            <div class="form__field">
+                <label for="password">Password:<span id="errPassword" class="error">Please use a secure password</span></label>
+                <input name="password" type="password" id="password" placeholder="Create a password">
+                
+            <div data-lastpass-icon-root="" style="position: relative !important; height: 0px !important; width: 0px !important; float: left !important;"></div></div>
+            
+            
+            <div class="form__submit flex">
+                <div class="form__submit-check flex">
+                    <span>By completing this form, you agree to Kliken's <a href="https://www.kliken.com/terms-of-service.html" target="_blank" style="display:inline-block">terms of service</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <input name="ianatz" type="hidden" id="ianatz" value="America/Denver">
+            <input name="tzoffset" type="hidden" id="tzoffset" value="-7:0:00">
+            <input name="tzdst" type="hidden" id="tzdst" value="True">
+            <input type="submit" name="btnSignUp" value="Get Started" onclick="return doSubmitForm();" id="btnSignUp" class="btn btn-primary">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+    <section class="main-nav flex justify-between align-center container">
+        <h1><a href="/index.html"><img src="images/logo-x2.png" width="226" height="85" alt="Kliken logo"></a></h1>
+        <button class="main-nav_icon">
+            <span class="material-symbols-outlined">
+                menu
+            </span>
+        </button>
+        <nav>
+            <ul class="flex">
+                <li><a href="">Overview</a></li>
+                <li><a href="">Identity-baed marketing</a></li>
+                <li><a href="">Benefits</a>
+                <li><a href="">Results</a></li>
+                <li><a href="">Faqs</a></li>
+                
+            </ul>
+        </nav>
+
+        <svg width="1600" height="234" viewBox="0 0 1600 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g opacity="0.2" filter="url(#filter0_d_121_489)">
+            <path d="M-14.9519 134.531C-14.9519 134.531 43.8544 108.509 203.583 146.668C363.311 184.828 377.801 82.0406 528.2 66.1546C678.599 50.2686 780.673 190.568 920.293 178.825C1059.91 167.083 1101.25 40.8455 1306.41 -5.03832C1511.58 -50.9222 1598.17 14.7723 1598.17 14.7723" stroke="white" stroke-width="7"/>
+            </g>
+            <defs>
+            <filter id="filter0_d_121_489" x="-46.3628" y="-34.8156" width="1676.65" height="267.839" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dy="20"/>
+            <feGaussianBlur stdDeviation="15"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0.219608 0 0 0 0 0.219608 0 0 0 0 0.223529 0 0 0 1 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_121_489"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_121_489" result="shape"/>
+            </filter>
+            </defs>
+        </svg>
+    </section>
+
+    <section class="hero container">
+        <div class="hero-banner">
+            <div class="hero-banner_content">
+                <h2 class="hero-heading">
+                    <span class="highlight">Elevate</span> your 
+                    <span class="big-text">Event's Success</span> 
+                    with <span class="accent">Precision-Targeted Ads</span>
+                </h2>
+                <p class="hero-text">
+                    Reach the right audience, secure quality sponsors, and maximize your ROI.
+                </p>
+               
+                <button type="button" class="btn btn-primary cta" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Start for free
+                </button>
+            </div>
+            <div class="hero-banner_img">
+                <img src="images/hero-img.png" alt="speaker at an event with audience" />
+            </div>
+        </div>
+    </section>
+
+    <section class="checkmark-list">
+        <ul class="container flex justify-between">
+            <li class="flex align-center"><i class="material-icons-outlined">check_circle</i>Convert interest into registrations</li>
+            <li class="flex align-center"><i class="material-icons-outlined">check_circle</i>Attract high-quality attendees</li>
+            <li class="flex align-center"><i class="material-icons-outlined">check_circle</i>Manage your marketing budget </li>
+        </ul>
+    </section>
+
+    <section class="strategy">
+        <svg width="1611" height="538" viewBox="0 0 1611 538" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g opacity="0.2" filter="url(#filter0_d_121_547)">
+            <path d="M1580.41 484.074C1580.41 484.074 1516.18 487.075 1381.05 393.745C1245.93 300.415 1195.25 391.01 1049.29 351.443C903.318 311.876 858.876 144.162 724.456 104.629C590.035 65.096 505.856 167.849 297.981 136.449C90.1068 105.049 33.1195 12.4882 33.1195 12.4882" stroke="white" stroke-width="7"/>
+            </g>
+            <defs>
+            <filter id="filter0_d_121_547" x="0.142334" y="0.648825" width="1610.43" height="536.937" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dy="20"/>
+            <feGaussianBlur stdDeviation="15"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0.219608 0 0 0 0 0.219608 0 0 0 0 0.223529 0 0 0 1 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_121_547"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_121_547" result="shape"/>
+            </filter>
+            </defs>
+        </svg>
+        <div class="container flex justify-between">
+            <h3>
+                <span class="sm">Your <span class="highlight">go-to solution</span> for</span>
+                Event Marketing strategy
+            </h3>
+            <ul>
+                <li class="targeting flex align-center active">
+                    <span class="circle"><i class="material-icons-outlined">person_search</i></span>
+                    <span class="text">Identity-Based Targeting</span>
+                </li>
+                <li class="options flex align-center">
+                    <span class="circle"><i class="material-symbols-outlined">instant_mix</i></span>
+                    <span class="text">Budget-Friendly Options</span> 
+                </li>
+                <li class="analytics flex align-center">
+                    <span class="circle"><i class="material-icons-outlined">bar_chart</i></span>
+                    <span class="text">Comprehensive Analytics</span>
+                </li>
+            </ul>
+            <div class="strategy-content">
+                <div class="slide active">
+                    <h4><span class="highlight">Reach </span>the perfect <span class="accent">audience</span> with precision</h4>
+                    <p>By analyzing demographics, behaviors, and past interactions, we are able to increases the likelihood of engagement and registration, ensuring that your event attracts participants who are genuinely interested and likely to benefit from your content.</p>
+                </div>
+                <div class="slide">
+                    <h4><span class="highlight">Optimize </span> your <span class="accent">spend</span> for maximum impact</h4>
+                    <p>Our platform offers flexible spending options to fit your specific needs and goals. We utilize advanced algorithms to monitor ad performance in real-time and adjust spending to focus on the highest-performing ads.</p>
+                </div>
+                <div class="slide">
+                    <h4>Gain <span class="highlight">insights</span> for continuous <span class="accent"> improvement</span></h4>
+                    <p>Our real-time dashboards and detailed reports offer a clear view of key metrics such as click-through rates, conversions, and ROI, enabling you to make informed decisions, fine-tune your strategies, and improve performance over time.</p>
+                </div>
+                <div class="strategy-indicators flex">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="blurb container">
+            Our <span class="bold"> advanced</span> <span class="bold accent"> identity-based marketing</span> ensures your ads reach the most relevant audience, driving <span class="bold"> high-quality attendees</span> and sponsors to your events.
+        </div>
+
+        <div class="feature flex align-center feature-top">
+            <picture>
+                <source srcset="images/look-alike-audience-rect.jpg" media="(max-width: 960px)"> 
+                <img src="images/look-alike-audience.png" alt="">
+              </picture>
+              
+            <div class="feature-content">
+                <h3><span class="highlight">Expand</span> your reach with look-alike, <span class="accent">audiences</span></h3>
+                <p>Using past attendee and vendor lists, Kliken creates profiles of ideal participants to help you find and target new participants who share similar attributes.</p>
+                <button type="button" class="btn btn-primary cta" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Grow seamlessly
+                </button>
+            </div>
+
+            <svg width="1600" height="488" viewBox="0 0 1600 488" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g opacity="0.2" filter="url(#filter0_d_121_468)">
+                <path d="M9.91938 434.635C9.91938 434.635 63.1338 398.53 227.109 407.554C391.084 416.578 386.987 312.856 532.132 270.369C677.277 227.883 802.763 347.701 938.042 311.215C1073.32 274.73 1091.45 143.141 1285.12 61.3593C1478.8 -20.4223 1575.73 28.7529 1575.73 28.7529" stroke="white" stroke-width="7"/>
+                </g>
+                <defs>
+                <filter id="filter0_d_121_468" x="-2.04102" y="0.593506" width="1629.35" height="486.943" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                <feOffset dx="20" dy="20"/>
+                <feGaussianBlur stdDeviation="15"/>
+                <feComposite in2="hardAlpha" operator="out"/>
+                <feColorMatrix type="matrix" values="0 0 0 0 0.219608 0 0 0 0 0.219608 0 0 0 0 0.223529 0 0 0 1 0"/>
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_121_468"/>
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_121_468" result="shape"/>
+                </filter>
+                </defs>
+                </svg>
+        </div>
+
+        <div class="feature flex align-center feature-mid">
+            <div class="feature-content">
+                <h3>Get your event <span class="highlight">seen </span>with <span class="accent">contextual targeting</span></h3>
+                <p>Your ads will be shown in the most relevant online contexts, increasing the likelihood of attracting the right attendees and sponsors.</p>
+                <button type="button" class="btn btn-primary cta" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Get noticed
+                </button>
+            </div>
+            <picture>
+                <source srcset="images/contextual-targeting-rect.jpg" media="(max-width: 960px)"> 
+                <img src="images/contextual-targeting.png" alt="">
+              </picture>
+            
+              <svg width="1600" height="443" viewBox="0 0 1600 443" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g opacity="0.2" filter="url(#filter0_d_121_467)">
+                <path d="M17.5858 14.1945C17.5858 14.1945 81.5184 7.26685 222.105 92.1483C362.691 177.03 407.722 83.5023 555.839 114.058C703.955 144.614 758.582 309.293 895.171 340.521C1031.76 371.75 1109.49 264.036 1318.9 282.65C1528.3 301.264 1590.85 390.162 1590.85 390.162" stroke="white" stroke-width="7"/>
+                </g>
+                <defs>
+                <filter id="filter0_d_121_467" x="-12.7856" y="0.558105" width="1636.5" height="441.622" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                <feOffset dy="20"/>
+                <feGaussianBlur stdDeviation="15"/>
+                <feComposite in2="hardAlpha" operator="out"/>
+                <feColorMatrix type="matrix" values="0 0 0 0 0.219608 0 0 0 0 0.219608 0 0 0 0 0.223529 0 0 0 1 0"/>
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_121_467"/>
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_121_467" result="shape"/>
+                </filter>
+                </defs>
+                </svg>
+
+        </div>
+        <div class="feature flex align-center feature-bottom">
+            <picture>
+                <source srcset="images/retargeting-rect.jpg" media="(max-width: 960px)"> 
+                <img src="images/retargeting.png" alt="">
+              </picture>
+            <div class="feature-content">
+                <h3><span class="highlight">Maximize </span>repeat, <span class="accent">attendance</span> with retargeting</h3>
+                <p>Re-engage previous attendees and interested parties with targeted ads, keeping your event top-of-mind and boosting repeat attendance.</p>
+                <button type="button" class="btn btn-primary cta" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Maximize attendance
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <section class="why container">
+        <h3 class="flex"><span class="highlight sm">Why</span>Choose us</h3>
+
+        <div class="why-cards flex justify-between">
+            <div class="card">
+                <div class="material-icons-outlined">hub</div>
+                <h4>Effecient</h4>
+                <p>Our user-friendly interface makes ad creation and management a breeze, even with limited resources.</p>
+            </div>
+
+            <div class="card">
+                <div class="material-symbols-outlined">search_insights</div>
+                <h4>Simple</h4>
+                <p>Maximize your ROI with optimized budget management and clear insights into your campaign’s performance.</p>
+            </div>
+
+            <div class="card">
+                <div class="material-symbols-outlined">target</div>
+                <h4>Targeted</h4>
+                <p>Our advanced targeting capabilities ensure your ads are seen by the right people across multiple platforms.</p>
+            </div>
+        </div>
+        <svg width="1600" height="269" viewBox="0 0 1600 269" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g opacity="0.2" filter="url(#filter0_d_121_495)">
+            <path d="M-0.148698 15.6981C-0.148698 15.6981 61.9281 -0.254878 212.582 63.7601C363.235 127.775 394.432 28.7936 544.835 37.965C695.239 47.1365 772.388 202.366 911.517 213.843C1050.65 225.321 1112.09 107.645 1321.25 96.2758C1530.42 84.9065 1604.67 164 1604.67 164" stroke="white" stroke-width="7"/>
+            </g>
+            <defs>
+            <filter id="filter0_d_121_495" x="-31.0142" y="0.433105" width="1668.23" height="267.696" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dy="20"/>
+            <feGaussianBlur stdDeviation="15"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0.219608 0 0 0 0 0.219608 0 0 0 0 0.223529 0 0 0 1 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_121_495"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_121_495" result="shape"/>
+            </filter>
+            </defs>
+            </svg>
+    </section>
+
+    <section class="testimonials container">
+        <h3><span class="sm highlight flex">Our reults</span>Speak for themselves</h3>
+        <div class="testimonial-slider">
+            <div class="testimonial-controls">
+                <button class="prev">
+                    <span class="material-symbols-outlined">
+                        arrow_forward_ios
+                    </span>
+                </button>
+                <button class="next">
+                    <span class="material-symbols-outlined">
+                        arrow_forward_ios
+                    </span>
+                </button>
+            </div>
+            <div class="slide flex justify-between active">
+                <p>Kliken has been incredible for our business. It simplifies the process of running online ads, which can be a major headache! We have had tremendous success with Kliken Ads. We highly recommend working with Kliken.</p>
+                <div class="author">
+                    <h4 class="accent">~ Rachel - CakeSafe</h4>
+                    <div class="rating">
+                        <svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+                            <rect width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask0_121_513)">
+                            <path d="M11.65 42L14.9 27.95L4 18.5L18.4 17.25L24 4L29.6 17.25L44 18.5L33.1 27.95L36.35 42L24 34.55L11.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask1_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="48" y="0" width="48" height="48">
+                            <rect x="48" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask1_121_513)">
+                            <path d="M59.65 42L62.9 27.95L52 18.5L66.4 17.25L72 4L77.6 17.25L92 18.5L81.1 27.95L84.35 42L72 34.55L59.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask2_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="96" y="0" width="48" height="48">
+                            <rect x="96" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask2_121_513)">
+                            <path d="M107.65 42L110.9 27.95L100 18.5L114.4 17.25L120 4L125.6 17.25L140 18.5L129.1 27.95L132.35 42L120 34.55L107.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask3_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="144" y="0" width="48" height="48">
+                            <rect x="144" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask3_121_513)">
+                            <path d="M155.65 42L158.9 27.95L148 18.5L162.4 17.25L168 4L173.6 17.25L188 18.5L177.1 27.95L180.35 42L168 34.55L155.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask4_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="192" y="0" width="48" height="48">
+                            <rect x="192" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask4_121_513)">
+                            <path d="M203.65 42L206.9 27.95L196 18.5L210.4 17.25L216 4L221.6 17.25L236 18.5L225.1 27.95L228.35 42L216 34.55L203.65 42Z" fill="#F58220"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="slide flex justify-between">
+                <p>If I could give advice to people on the fence: get started ASAP. You will see a return immediately. It is automated, cost effective and delivers. It is the ultimate marketing solution. </p>
+                <div class="author">
+                    <h4 class="accent">~ Seth - Dr. TechLove</h4>
+                    <div class="rating">
+                        <svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+                            <rect width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask0_121_513)">
+                            <path d="M11.65 42L14.9 27.95L4 18.5L18.4 17.25L24 4L29.6 17.25L44 18.5L33.1 27.95L36.35 42L24 34.55L11.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask1_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="48" y="0" width="48" height="48">
+                            <rect x="48" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask1_121_513)">
+                            <path d="M59.65 42L62.9 27.95L52 18.5L66.4 17.25L72 4L77.6 17.25L92 18.5L81.1 27.95L84.35 42L72 34.55L59.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask2_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="96" y="0" width="48" height="48">
+                            <rect x="96" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask2_121_513)">
+                            <path d="M107.65 42L110.9 27.95L100 18.5L114.4 17.25L120 4L125.6 17.25L140 18.5L129.1 27.95L132.35 42L120 34.55L107.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask3_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="144" y="0" width="48" height="48">
+                            <rect x="144" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask3_121_513)">
+                            <path d="M155.65 42L158.9 27.95L148 18.5L162.4 17.25L168 4L173.6 17.25L188 18.5L177.1 27.95L180.35 42L168 34.55L155.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask4_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="192" y="0" width="48" height="48">
+                            <rect x="192" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask4_121_513)">
+                            <path d="M203.65 42L206.9 27.95L196 18.5L210.4 17.25L216 4L221.6 17.25L236 18.5L225.1 27.95L228.35 42L216 34.55L203.65 42Z" fill="#F58220"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="slide flex justify-between">
+                <p>I’m not sure what the secret sauce is, but this is hte first worthwhile marketing money I’ve spent in the past 2 years.</p>
+                <div class="author">
+                    <h4 class="accent">~ Kory</h4>
+                    <div class="rating">
+                        <svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+                            <rect width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask0_121_513)">
+                            <path d="M11.65 42L14.9 27.95L4 18.5L18.4 17.25L24 4L29.6 17.25L44 18.5L33.1 27.95L36.35 42L24 34.55L11.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask1_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="48" y="0" width="48" height="48">
+                            <rect x="48" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask1_121_513)">
+                            <path d="M59.65 42L62.9 27.95L52 18.5L66.4 17.25L72 4L77.6 17.25L92 18.5L81.1 27.95L84.35 42L72 34.55L59.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask2_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="96" y="0" width="48" height="48">
+                            <rect x="96" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask2_121_513)">
+                            <path d="M107.65 42L110.9 27.95L100 18.5L114.4 17.25L120 4L125.6 17.25L140 18.5L129.1 27.95L132.35 42L120 34.55L107.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask3_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="144" y="0" width="48" height="48">
+                            <rect x="144" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask3_121_513)">
+                            <path d="M155.65 42L158.9 27.95L148 18.5L162.4 17.25L168 4L173.6 17.25L188 18.5L177.1 27.95L180.35 42L168 34.55L155.65 42Z" fill="#F58220"/>
+                            </g>
+                            <mask id="mask4_121_513" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="192" y="0" width="48" height="48">
+                            <rect x="192" width="48" height="48" fill="#F58220"/>
+                            </mask>
+                            <g mask="url(#mask4_121_513)">
+                            <path d="M203.65 42L206.9 27.95L196 18.5L210.4 17.25L216 4L221.6 17.25L236 18.5L225.1 27.95L228.35 42L216 34.55L203.65 42Z" fill="#F58220"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-indicators flex">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+      
+    <section class="bottom">
+        <div class="bottom-inner container">
+            <h4 class="highlight">Maximize your events potential</h4>
+            <p>Powerful AI-based technology built like the largest companies in the world, but designed for event professionals like you.</p>
+            <button type="button" class="btn btn-primary cta" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Start for free
+            </button>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5.3 JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>
